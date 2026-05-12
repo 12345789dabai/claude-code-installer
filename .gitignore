@@ -1,0 +1,18 @@
+# 打包输出
+dist/
+build/
+*.spec
+
+# Node.js (用于生成 docx 的临时依赖)
+node_modules/
+package.json
+package-lock.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统
+.DS_Store
+Thumbs.db
