@@ -1,0 +1,3 @@
+# 打包用：pip install pyinstaller
+# 运行时无需任何第三方依赖（仅用 Python 标准库）
+pyinstaller>=6.0
